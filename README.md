@@ -8,6 +8,8 @@ I have successfully completed 1,011 hours of professional training at StackFuel,
 
 My work focuses on transforming data into clear insights, building dashboards, identifying business patterns, and communicating actionable recommendations.
 
+📄 **[Download my CV (PDF) – German](./Georges_Kanaan_Lebenslauf_Zertifikate.pdf)**
+
 ## 🛠 Technical Skills
 
 - **SQL:** Relational databases, database design, JOINs, aggregations, subqueries, CTEs, window functions
